@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "depost": {
+      "type": "http",
+      "url": "https://api.depost.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.depost_api_key}"
+      }
+    }
+  }
+}

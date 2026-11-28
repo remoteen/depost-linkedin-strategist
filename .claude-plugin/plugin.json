@@ -1,7 +1,7 @@
 {
   "name": "depost-linkedin-strategist",
   "displayName": "LinkedIn Strategist Agents",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "description": "Score your LinkedIn posts against your own average from the analytics file you export yourself, and write posts that do not read as machine-written - both with no account. Connect Depost AI for the niche comparison, your voice and the full strategist.",
   "author": {
     "name": "Depost AI",
@@ -22,5 +22,13 @@
   "documentationUrl": "https://depost.ai/blog/connect-claude-to-linkedin",
   "supportUrl": "https://depost.ai",
   "privacyPolicyUrl": "https://depost.ai/privacy",
-  "termsOfServiceUrl": "https://depost.ai/terms"
+  "termsOfServiceUrl": "https://depost.ai/terms",
+  "userConfig": {
+    "depost_api_key": {
+      "type": "string",
+      "title": "Depost API key",
+      "description": "Create one in Depost AI under Settings -> MCP. It starts dp_mcp_. Leave this empty to use only the two workflows that need no account.",
+      "sensitive": true
+    }
+  }
 }

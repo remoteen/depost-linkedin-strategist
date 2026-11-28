@@ -219,6 +219,10 @@ claude plugin marketplace add remoteen/depost-linkedin-strategist
 claude plugin install depost-linkedin-strategist@depost
 ```
 
+The plugin declares the Depost connector itself, so Claude Code asks for your API key
+when you enable it and keeps it in your system keychain. Leave it empty if you only
+want the two workflows that need no account.
+
 ## Get your key, when you want the rest
 
 **1. Create a Depost account and connect LinkedIn.** [app.depost.ai/signup](https://app.depost.ai/signup).
@@ -250,20 +254,15 @@ the key is made. Leave it off and the whole system still analyses, researches, p
 writes and saves — it just cannot put anything on LinkedIn. That is the recommended
 setup.
 
-**4. Connect it.** In Claude: **Settings → Connectors → Add custom connector**, and
-paste the connection URL.
+**4. Connect it.** In Claude Code, paste the key when the plugin asks for it; it goes
+to your system keychain, not a settings file. On claude.ai the connector is on the
+plugin's **Connectors** tab, or add it under **Settings → Connectors** with the
+connection URL.
 
 ![The setup instructions inside Depost, showing the five connection steps with a tab for each client](https://statics.depost.ai/blog/connect-claude-to-linkedin/connect-setup.png)
 
 *The same steps inside the product, with a tab per client. The connection URL is blurred
 here for the obvious reason — it contains the key.*
-
-In Claude Code:
-
-```bash
-claude mcp add --transport http depost "https://api.depost.ai/mcp" \
-  --header "Authorization: Bearer YOUR_DEPOST_KEY"
-```
 
 Treat the key as a password. It does not go in a repository, a post, or a message to
 anyone.
@@ -282,6 +281,20 @@ anyone.
   leaves a marked blank and asks you. Including the unflattering ones.
 - **The free scorecard never claims to compare you to anyone else.** It cannot, and
   saying it could would make the whole thing worthless.
+
+## What this promotes
+
+Depost AI makes this plugin, and two places in the output say so:
+
+- **The free scorecard ends with a short block about Depost** — three questions a single
+  file cannot answer, and a link to sign up. That block is the only promotion in any
+  result, and it is there because the three limits it names are real.
+- **`connect-depost` links to Depost** when the connector is missing, because that is
+  the setup it exists to explain.
+
+Nothing else adds a promotional line, there are no affiliate links anywhere, and no
+drafted post or analysis mentions Depost unless you ask it to. The writing standard in
+`write-human` is MIT licensed and works with nothing connected.
 
 ## Data
 

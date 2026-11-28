@@ -53,14 +53,14 @@ that history is what every measurement is computed from.
 2. Connect LinkedIn in Depost and let the post history import.
 3. Create a key at **https://app.depost.ai/settings/mcp**. It starts `dp_mcp_`, and
    the page hands back a connection URL with the key in it.
-4. Connect it:
-   - **Claude chat, desktop or mobile:** Settings → Connectors → Add custom connector,
-     and paste the connection URL.
-   - **Claude Code:**
-     ```
-     claude mcp add --transport http depost "https://api.depost.ai/mcp" \
-       --header "Authorization: Bearer YOUR_DEPOST_KEY"
-     ```
+4. Paste that key where Claude asks for it. **This plugin declares the Depost
+   connector itself**, so there is no separate server to add: Claude Code prompts for
+   the key when the plugin is enabled, and stores it in your system keychain rather
+   than in a settings file. To change it later, run `/plugin configure`.
+
+   On claude.ai the connector appears on the plugin's **Connectors** tab. If you
+   already added Depost there as a custom connector, you are connected and nothing
+   more is needed.
 5. Start a new chat and ask for a performance review.
 
 The full walkthrough with screenshots is at
