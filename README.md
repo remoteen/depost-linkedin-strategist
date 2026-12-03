@@ -230,12 +230,12 @@ Depost imports your post history and runs the first analysis — that history is
 every measurement is computed from.
 
 **2. Create the key.** **[Settings → MCP](https://app.depost.ai/settings/mcp)**. It
-starts `dp_mcp_`, and the page hands back a connection URL with the key in it.
+starts `dp_mcp_`, and you can copy it again later from the key's own page.
 
 ![The Depost key creation screen, with each permission listed and publishing switched off](https://statics.depost.ai/blog/connect-claude-to-linkedin/create-key.png)
 
-*Name the key after the account or client that will hold it. Publishing is marked high
-risk and stays off until you choose otherwise.*
+*Name the key after the account or client that will hold it. Publishing stays off
+until you choose otherwise.*
 
 **3. Tick the permissions you want.** A new key gets four by default, and they cover
 almost everything:
@@ -256,13 +256,12 @@ setup.
 
 **4. Connect it.** In Claude Code, paste the key when the plugin asks for it; it goes
 to your system keychain, not a settings file. On claude.ai the connector is on the
-plugin's **Connectors** tab, or add it under **Settings → Connectors** with the
-connection URL.
+plugin's **Connectors** tab. You can also add `https://api.depost.ai/mcp` under
+**Settings → Connectors** and sign in to Depost when Claude asks, which needs no key.
 
 ![The setup instructions inside Depost, showing the five connection steps with a tab for each client](https://statics.depost.ai/blog/connect-claude-to-linkedin/connect-setup.png)
 
-*The same steps inside the product, with a tab per client. The connection URL is blurred
-here for the obvious reason — it contains the key.*
+*The same steps inside the product, with a tab per client.*
 
 Treat the key as a password. It does not go in a repository, a post, or a message to
 anyone.

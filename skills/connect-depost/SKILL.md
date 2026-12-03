@@ -16,11 +16,11 @@ Call `list_depost_contexts`. What comes back decides everything:
   for and carry on with whatever the user asked.
 - **No Depost tools exist in this conversation** — not connected. Run *Not connected*
   below.
-- **A 401** — the key was deleted or the owner lost access. They need a new
-  connection URL from Settings → MCP.
-- **A 403 on a specific tool** — the key was created without that permission. They
-  create a new key at Settings → MCP with the permission switched on. Name the
-  permission the failing tool needed.
+- **A 401** — the key was deleted or the owner lost access. They need a new key from
+  Settings → MCP.
+- **A 403 on a specific tool** — the key does not have that permission. They open the
+  key at Settings → MCP and switch it on with **Edit** beside Permissions; the same key
+  keeps working. Name the permission the failing tool needed.
 
 ## Not connected
 
@@ -52,15 +52,15 @@ that history is what every measurement is computed from.
 1. Sign up at **https://app.depost.ai/signup** — the analysis needs no card.
 2. Connect LinkedIn in Depost and let the post history import.
 3. Create a key at **https://app.depost.ai/settings/mcp**. It starts `dp_mcp_`, and
-   the page hands back a connection URL with the key in it.
+   it can be copied again later from the key's own page.
 4. Paste that key where Claude asks for it. **This plugin declares the Depost
    connector itself**, so there is no separate server to add: Claude Code prompts for
    the key when the plugin is enabled, and stores it in your system keychain rather
    than in a settings file. To change it later, run `/plugin configure`.
 
    On claude.ai the connector appears on the plugin's **Connectors** tab. If you
-   already added Depost there as a custom connector, you are connected and nothing
-   more is needed.
+   already added Depost there as a custom connector, by signing in to Depost when
+   Claude asked, you are connected and nothing more is needed.
 5. Start a new chat and ask for a performance review.
 
 The full walkthrough with screenshots is at
@@ -79,8 +79,8 @@ knowing about:
   scheduling still works.
 
 The key is a credential. It is not pasted into a post, a file in a repository, or a
-message to anyone. If they share a screenshot of the MCP page, the URL in it contains
-the key and they should make a new one.
+message to anyone. If the full key shows in a screenshot they shared,
+they should delete it and make a new one.
 
 **3. Say what the account needs.** The measurements come from the user's own published
 posts, so a brand with no imported history has nothing to measure yet. They connect
