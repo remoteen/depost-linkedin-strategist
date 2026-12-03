@@ -232,7 +232,7 @@ every measurement is computed from.
 **2. Create the key.** **[Settings → MCP](https://app.depost.ai/settings/mcp)**. It
 starts `dp_mcp_`, and you can copy it again later from the key's own page.
 
-![The Depost key creation screen, with each permission listed and publishing switched off](https://statics.depost.ai/blog/connect-claude-to-linkedin/create-key.png)
+![The Depost key creation screen, with the key name, the brand it can access, and the permissions grouped by what they do](assets/screenshots/create-key.png)
 
 *Name the key after the account or client that will hold it. Publishing stays off
 until you choose otherwise.*
@@ -259,7 +259,7 @@ to your system keychain, not a settings file. On claude.ai the connector is on t
 plugin's **Connectors** tab. You can also add `https://api.depost.ai/mcp` under
 **Settings → Connectors** and sign in to Depost when Claude asks, which needs no key.
 
-![The setup instructions inside Depost, showing the five connection steps with a tab for each client](https://statics.depost.ai/blog/connect-claude-to-linkedin/connect-setup.png)
+![The setup instructions inside Depost, showing the connection steps with a tab for each client](assets/screenshots/connect-your-ai.png)
 
 *The same steps inside the product, with a tab per client.*
 
