@@ -32,6 +32,23 @@ measurement across hundreds of creators. `restsOnFewPosts: true` is the warning.
   The same pattern can be `not_enough` in a narrow cut and clearly positive in a
   wider one.
 
+## When their own size cannot answer: `atEverySize`
+
+Narrowing with `audienceBand=mine` is how most opener rows end up saying nothing.
+On a small account ten of the eleven come back under the floor, and the honest
+answer looks like silence.
+
+It is not silence. A dimension that could not be answered at their band carries
+`atEverySize`: the same dimension read across every audience size, with its own
+`population`. Both are returned and both are labelled.
+
+Use it. Reporting "we cannot say" when the library has a clear answer is the same
+mistake as reading `not_enough` as a no.
+
+But name the size it came from, every time. A pattern measured across accounts far
+larger than theirs is a direction for them, not a promise — and the audience-band
+numbers exist precisely because some shapes reverse at the small end.
+
 ## Two sums that are not two windows
 
 `get_pattern_evidence` and `get_content_breakdown` are different calculations, not
