@@ -1,7 +1,7 @@
 {
   "name": "depost-linkedin-strategist",
-  "displayName": "LinkedIn Strategist Agents",
-  "version": "0.9.0",
+  "displayName": "LinkedIn Strategist Agents by Depost AI",
+  "version": "0.9.1",
   "description": "Score your LinkedIn posts against your own average from the analytics file you export yourself, and write posts that do not read as machine-written - both with no account. Connect Depost AI for the niche comparison, your voice and the full strategist.",
   "author": {
     "name": "Depost AI",
@@ -18,7 +18,7 @@
     "social-media",
     "agents"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://depost.ai/blog/connect-claude-to-linkedin",
   "supportUrl": "https://depost.ai",
   "privacyPolicyUrl": "https://depost.ai/privacy",

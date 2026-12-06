@@ -1,4 +1,4 @@
-# LinkedIn Strategist Agents
+# LinkedIn Strategist Agents by Depost AI
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/agents-orbit-dark.gif">
@@ -209,15 +209,15 @@ the conversation instead of handing a job over.
 **Claude (chat, desktop, mobile)**
 
 1. **Customize → Plugins → Add → Add marketplace**, and paste this repository's URL.
-2. Install **LinkedIn Strategist Agents**.
+2. Install **LinkedIn Strategist Agents by Depost AI**.
 3. Ask: *my LinkedIn scorecard*.
 
 **Claude Code**
 
-```bash
-claude plugin marketplace add remoteen/depost-linkedin-strategist
-claude plugin install depost-linkedin-strategist@depost
-```
+Run **/plugin** in a session, add this repository as a marketplace, then install the
+plugin from the **Discover** tab. Claude Code's own
+[install guide](https://code.claude.com/docs/en/plugins/install) covers the terminal,
+VS Code and the desktop app.
 
 The plugin declares the Depost connector itself, so Claude Code asks for your API key
 when you enable it and keeps it in your system keychain. Leave it empty if you only
