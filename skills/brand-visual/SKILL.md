@@ -26,9 +26,15 @@ here means a new key, not a missing feature.
    `shape` to narrow it. Those posts' numbers belong to their own writers, never to
    this brand.
 4. Draw it.
-5. `attach_post_image_from_url` if it is already at a public URL, otherwise
-   `get_post_media_upload_instructions`, hand the user the browser upload link if you
-   cannot send files, then `confirm_post_media_upload` with the uploadId.
+5. Attach it to the draft:
+   - `attach_post_image_from_url` if it is already at a public URL.
+   - `attach_post_image_from_base64` if you have the image itself (you drew it, or can
+     read the file): the bytes base64 encoded or as a data URL, up to 10MB. The format
+     is read from the bytes, so the label does not matter.
+   - Otherwise `get_post_media_upload_instructions`, hand the user the browser upload
+     link, then `confirm_post_media_upload` with the uploadId. Use this for a large
+     file, since base64 is long, and for a picture you can see but not read as bytes,
+     such as one the user attached in chat.
 
 ## Reading the looks list
 
